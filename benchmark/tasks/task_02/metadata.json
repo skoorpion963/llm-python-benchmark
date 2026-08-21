@@ -1,0 +1,9 @@
+{
+  "id": "task_02",
+  "title": "Build deterministic user sessions",
+  "category": "business_logic",
+  "difficulty": "medium",
+  "max_score": 100,
+  "target_files": ["src/event_processor/services/sessions.py"]
+}
+

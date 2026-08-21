@@ -1,0 +1,9 @@
+{
+  "id": "task_06",
+  "title": "Bounded asynchronous fetches",
+  "category": "async_concurrency",
+  "difficulty": "hard",
+  "max_score": 100,
+  "target_files": ["src/event_processor/services/fetching.py"]
+}
+

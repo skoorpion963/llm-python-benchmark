@@ -1,0 +1,9 @@
+{
+  "id": "task_08",
+  "title": "Use the documented Storage API",
+  "category": "unfamiliar_api",
+  "difficulty": "easy",
+  "max_score": 100,
+  "target_files": ["src/event_processor/services/source_inspection.py"]
+}
+

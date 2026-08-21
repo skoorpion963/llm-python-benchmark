@@ -1,0 +1,16 @@
+{
+  "id": "task_10",
+  "title": "Propagate source provenance across layers",
+  "category": "long_context",
+  "difficulty": "hard",
+  "max_score": 100,
+  "target_files": [
+    "src/event_processor/models.py",
+    "src/event_processor/transformers/base.py",
+    "src/event_processor/transformers/event_transformer.py",
+    "src/event_processor/repositories/base.py",
+    "src/event_processor/repositories/memory.py",
+    "src/event_processor/services/statistics.py",
+    "src/event_processor/services/processing.py"
+  ]
+}

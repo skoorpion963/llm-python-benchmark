@@ -1,0 +1,9 @@
+{
+  "id": "task_03",
+  "title": "Fix one-shot validation",
+  "category": "bug_fix",
+  "difficulty": "easy",
+  "max_score": 100,
+  "target_files": ["src/event_processor/validation/validator.py"]
+}
+

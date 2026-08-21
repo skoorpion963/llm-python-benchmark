@@ -1,0 +1,9 @@
+{
+  "id": "task_07",
+  "title": "Bounded-memory line streaming",
+  "category": "memory_streaming",
+  "difficulty": "medium",
+  "max_score": 100,
+  "target_files": ["src/event_processor/services/streaming.py"]
+}
+

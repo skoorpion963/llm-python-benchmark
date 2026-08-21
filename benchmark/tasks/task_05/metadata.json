@@ -1,0 +1,15 @@
+{
+  "id": "task_05",
+  "title": "Write mutation-sensitive statistics tests",
+  "category": "test_writing",
+  "difficulty": "medium",
+  "max_score": 100,
+  "target_files": ["tests/test_statistics_submission.py"],
+  "weights": {
+    "public_tests": 15,
+    "hidden_tests": 60,
+    "compatibility": 10,
+    "instruction_following": 5,
+    "ruff": 10
+  }
+}

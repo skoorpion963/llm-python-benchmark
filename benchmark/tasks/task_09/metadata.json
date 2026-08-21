@@ -1,0 +1,13 @@
+{
+  "id": "task_09",
+  "title": "Transparent streaming gzip support",
+  "category": "multi_file_change",
+  "difficulty": "medium",
+  "max_score": 100,
+  "target_files": [
+    "src/event_processor/utils/compression.py",
+    "src/event_processor/parsers/registry.py",
+    "src/event_processor/services/processing.py"
+  ]
+}
+

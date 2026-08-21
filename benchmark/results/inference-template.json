@@ -1,0 +1,17 @@
+{
+  "benchmark_version": "0.1.0",
+  "benchmark_commit": null,
+  "model": "gemma-local",
+  "model_config": {
+    "quantization": null,
+    "context_length": null
+  },
+  "task": "task_01",
+  "prompt_tokens": null,
+  "generated_tokens": null,
+  "time_to_first_token": null,
+  "generation_time": null,
+  "tokens_per_second": null,
+  "total_time": null,
+  "score": null
+}
