@@ -1,5 +1,11 @@
 # LLM Python Benchmark
 
+## External QA/AQA benchmarks
+
+For the Kilo Code workflow using **TestGenEval, SWT-Bench and Terminal-Bench**
+(20 pinned tasks each, sequential background agent sessions), see
+[external_benchmarks/README.md](external_benchmarks/README.md).
+
 ## Purpose
 
 This repository is a fully synthetic Python 3.12 project for evaluating a local coding

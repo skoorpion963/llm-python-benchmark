@@ -1,4 +1,7 @@
 .venv/
+.venv-qa/
+.benchmark-cache/
+external_benchmarks/local.json
 __pycache__/
 *.py[cod]
 .pytest_cache/

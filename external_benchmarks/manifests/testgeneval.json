@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "benchmark": "testgeneval",
+  "source_dataset": "kjain14/testgenevallite",
+  "dataset_revision": "15321b4dea8a26ce80f1c29c6b7ea8f64a82a943",
+  "dataset_file": "data/test-00000-of-00001.parquet",
+  "upstream_repo": "facebookresearch/testgeneval",
+  "upstream_revision": "67ea3ff37643b3078413d6e4fadaae00ce8d9e5d",
+  "setting": "full",
+  "selection": "20 Python files: 8 pytest internals plus reporting, formatting, validation and scientific utilities. One file per selected module; prefer shorter sources, no measured speed claim.",
+  "protocol": "Kilo agentic file-only full generation; official TestGenEval scorer. Not original one-shot leaderboard protocol.",
+  "tasks": [
+    {
+      "name": "pytest-dev__pytest-7168-129",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/_io/saferepr.py",
+      "source_lines": 103,
+      "row_sha256": "bff44b4baf4790590f6e18dbf94aa9425bb22f329968d3213a3d26221d331ecd"
+    },
+    {
+      "name": "pytest-dev__pytest-7373-68",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/mark/evaluate.py",
+      "source_lines": 124,
+      "row_sha256": "14be1994d66436c8ab0fffc416771bf1a3ca92420140af07583803f1e6549c45"
+    },
+    {
+      "name": "pytest-dev__pytest-9359-139",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/_code/source.py",
+      "source_lines": 217,
+      "row_sha256": "54f59ca350b233d4eb886ef94a556bedb2b015bee1d559c310812517a0101f4e"
+    },
+    {
+      "name": "pytest-dev__pytest-8365-174",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/tmpdir.py",
+      "source_lines": 236,
+      "row_sha256": "e769da80d0be1045d02cdecbb345ea2162d1993b04088c62604c5504e5013a37"
+    },
+    {
+      "name": "pytest-dev__pytest-7432-148",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/skipping.py",
+      "source_lines": 315,
+      "row_sha256": "ecacf14d9cbdfc95e32f0232d2b82ded0da9e29cc6d6a68a193e1a1b72f6f294"
+    },
+    {
+      "name": "pytest-dev__pytest-5227-70",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/logging.py",
+      "source_lines": 662,
+      "row_sha256": "1c40380a73189f876e9be084b42c0772e4775ec2c15a598d9129a20878a3617a"
+    },
+    {
+      "name": "pytest-dev__pytest-5692-79",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/junitxml.py",
+      "source_lines": 695,
+      "row_sha256": "cb003bf631ef642e169bd6cb2efeffa62337b281d4ca455b903e4b64f8a80311"
+    },
+    {
+      "name": "pytest-dev__pytest-6116-207",
+      "repo": "pytest-dev/pytest",
+      "code_file": "src/_pytest/main.py",
+      "source_lines": 715,
+      "row_sha256": "793cc883b1b52ceb2027e77ff4928604df1f20fe1c90b48ab3daaaa398b790ce"
+    },
+    {
+      "name": "pylint-dev__pylint-5859-155",
+      "repo": "pylint-dev/pylint",
+      "code_file": "pylint/checkers/misc.py",
+      "source_lines": 203,
+      "row_sha256": "49fd134a5d5ac53b2b794e6640922f9742103608a5e9b19ba43b93be6f985911"
+    },
+    {
+      "name": "pylint-dev__pylint-7993-118",
+      "repo": "pylint-dev/pylint",
+      "code_file": "pylint/reporters/text.py",
+      "source_lines": 315,
+      "row_sha256": "7d1e08d2cf50361478aa3f3d8065b2115938770aa295c2858f684bab828cd7aa"
+    },
+    {
+      "name": "sphinx-doc__sphinx-7975-100",
+      "repo": "sphinx-doc/sphinx",
+      "code_file": "sphinx/environment/adapters/indexentries.py",
+      "source_lines": 180,
+      "row_sha256": "1a0655405ab554830f5e3648af72f28b85f0e73f73eee3d666a24902bd7a5690"
+    },
+    {
+      "name": "sphinx-doc__sphinx-8627-204",
+      "repo": "sphinx-doc/sphinx",
+      "code_file": "sphinx/util/typing.py",
+      "source_lines": 469,
+      "row_sha256": "069b8d3ae7b6a912fd1f84432e437903c52006ad55a59aec6e820ef4f478c438"
+    },
+    {
+      "name": "mwaskom__seaborn-3010-80",
+      "repo": "mwaskom/seaborn",
+      "code_file": "seaborn/_stats/regression.py",
+      "source_lines": 50,
+      "row_sha256": "ce23c7baa0abf82bb0be4601e83635c530dee2d49b1fcf844c85ab2f75e76f29"
+    },
+    {
+      "name": "astropy__astropy-12907-37",
+      "repo": "astropy/astropy",
+      "code_file": "astropy/modeling/separable.py",
+      "source_lines": 317,
+      "row_sha256": "eb22db6d2fc6b6f640007a6b7ece6f416a9f1ff7f0c7c663cea94e00d0467c5b"
+    },
+    {
+      "name": "scikit-learn__scikit-learn-25747-150",
+      "repo": "scikit-learn/scikit-learn",
+      "code_file": "sklearn/utils/_set_output.py",
+      "source_lines": 277,
+      "row_sha256": "61a28fb78c4bd617ad9af39f4644ac6597dcb445ceaf57b524be870d5a1566e5"
+    },
+    {
+      "name": "scikit-learn__scikit-learn-13584-52",
+      "repo": "scikit-learn/scikit-learn",
+      "code_file": "sklearn/utils/_pprint.py",
+      "source_lines": 435,
+      "row_sha256": "0aebbf2b5d67438a401e9e25825ad60f39fd3f6f78f7f5b3b8ea9a18973ba7dd"
+    },
+    {
+      "name": "scikit-learn__scikit-learn-25638-216",
+      "repo": "scikit-learn/scikit-learn",
+      "code_file": "sklearn/utils/multiclass.py",
+      "source_lines": 544,
+      "row_sha256": "bb904eac6d4b9150f6fb1cec98c36f120b9d0805701763e2cda98d5708bf6cb7"
+    },
+    {
+      "name": "scikit-learn__scikit-learn-10949-49",
+      "repo": "scikit-learn/scikit-learn",
+      "code_file": "sklearn/utils/validation.py",
+      "source_lines": 954,
+      "row_sha256": "728163c1983ada4c8ca8e45ceb6f35101212c585ba8a4643bee90cab67c293b0"
+    },
+    {
+      "name": "matplotlib__matplotlib-24265-201",
+      "repo": "matplotlib/matplotlib",
+      "code_file": "lib/matplotlib/style/core.py",
+      "source_lines": 274,
+      "row_sha256": "a89d58bd8d9519c26d4e7bed99bfb1cc711208b9a4c07d281a59948fb083459b"
+    },
+    {
+      "name": "matplotlib__matplotlib-26020-215",
+      "repo": "matplotlib/matplotlib",
+      "code_file": "lib/mpl_toolkits/axes_grid1/axes_grid.py",
+      "source_lines": 578,
+      "row_sha256": "b02166ca91a744e013cc9e815dc0073e84bdb79155d3c88e3a144e2c92d016d0"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "benchmark": "terminal-bench",
+  "source_dataset": "terminal-bench@2.0",
+  "selection": "QA/AQA terminal workflows; no GPU training tasks.",
+  "tasks": [
+    {
+      "name": "cancel-async-tasks",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "cancel-async-tasks"
+    },
+    {
+      "name": "build-cython-ext",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "build-cython-ext"
+    },
+    {
+      "name": "fix-git",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "fix-git"
+    },
+    {
+      "name": "git-multibranch",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "git-multibranch"
+    },
+    {
+      "name": "git-leak-recovery",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "git-leak-recovery"
+    },
+    {
+      "name": "sanitize-git-repo",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "sanitize-git-repo"
+    },
+    {
+      "name": "log-summary-date-ranges",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "log-summary-date-ranges"
+    },
+    {
+      "name": "regex-log",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "regex-log"
+    },
+    {
+      "name": "multi-source-data-merger",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "multi-source-data-merger"
+    },
+    {
+      "name": "large-scale-text-editing",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "large-scale-text-editing"
+    },
+    {
+      "name": "nginx-request-logging",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "nginx-request-logging"
+    },
+    {
+      "name": "openssl-selfsigned-cert",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "openssl-selfsigned-cert"
+    },
+    {
+      "name": "pypi-server",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "pypi-server"
+    },
+    {
+      "name": "modernize-scientific-stack",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "modernize-scientific-stack"
+    },
+    {
+      "name": "sqlite-db-truncate",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "sqlite-db-truncate"
+    },
+    {
+      "name": "db-wal-recovery",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "db-wal-recovery"
+    },
+    {
+      "name": "query-optimize",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "query-optimize"
+    },
+    {
+      "name": "kv-store-grpc",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "kv-store-grpc"
+    },
+    {
+      "name": "fix-code-vulnerability",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "fix-code-vulnerability"
+    },
+    {
+      "name": "headless-terminal",
+      "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+      "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+      "path": "headless-terminal"
+    }
+  ]
+}
